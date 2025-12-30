@@ -6,13 +6,13 @@
 }
 
 .navbar {
-    background-color: #667eea;
-    color: white;
+    background: linear-gradient(90deg, #0f2027 0%, #2c5364 100%);
+    color: #fff;
     padding: 20px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px #0f202733;
 }
 
 .navbar h1 {
@@ -21,18 +21,20 @@
 }
 
 .logout-btn {
-    background-color: #e74c3c;
-    color: white;
+    background: linear-gradient(90deg, #e53935 0%, #e35d5b 100%);
+    color: #fff;
     border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 4px 16px #e5393522;
+    transition: background 0.2s, transform 0.08s, box-shadow 0.2s;
     padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: background-color 0.3s;
 }
 
 .logout-btn:hover {
-    background-color: #c0392b;
+    background: linear-gradient(90deg, #e35d5b 0%, #e53935 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 24px #e5393533;
 }
 
 .dashboard-content {
@@ -64,20 +66,20 @@
 }
 
 .btn-create-issue {
-    background-color: #27ae60;
-    color: white;
+    background: linear-gradient(90deg, #26a69a 0%, #43cea2 100%);
+    color: #fff;
     border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 4px 16px #26a69a22;
+    transition: background 0.2s, transform 0.08s, box-shadow 0.2s;
     padding: 12px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
-    font-size: 1em;
-    transition: background-color 0.3s;
-    white-space: nowrap;
 }
 
 .btn-create-issue:hover {
-    background-color: #229954;
+    background: linear-gradient(90deg, #43cea2 0%, #26a69a 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 24px #26a69a33;
 }
 
 /* Filter Section Styles */

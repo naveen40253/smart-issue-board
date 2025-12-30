@@ -36,20 +36,19 @@
 }
 
 .badge {
-    padding: 6px 12px;
-    border-radius: 20px;
-    color: white;
-    font-size: 0.8em;
-    font-weight: bold;
-    white-space: nowrap;
+    background: linear-gradient(90deg, #26a69a 0%, #43cea2 100%);
+    color: #fff;
+    border-radius: 12px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
 }
 
 .priority-badge {
-    background-color: #e74c3c;
+    background: linear-gradient(90deg, #e53935 0%, #e35d5b 100%);
 }
 
 .status-badge {
-    background-color: #3498db;
+    background: linear-gradient(90deg, #0f2027 0%, #2c5364 100%);
 }
 
 .issue-description {
@@ -85,27 +84,58 @@
 }
 
 .btn-small {
-    padding: 8px 15px;
+    background: linear-gradient(90deg, #26a69a 0%, #43cea2 100%);
+    color: #fff;
     border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 0.9em;
-    font-weight: bold;
-    transition: background-color 0.3s;
-    background-color: #3498db;
-    color: white;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 4px 16px #26a69a22;
+    transition: background 0.2s, transform 0.08s, box-shadow 0.2s;
 }
 
 .btn-small:hover {
-    background-color: #2980b9;
+    background: linear-gradient(90deg, #43cea2 0%, #26a69a 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 24px #26a69a33;
 }
 
 .btn-danger {
-    background-color: #e74c3c;
+    background: linear-gradient(90deg, #e53935 0%, #e35d5b 100%);
 }
 
 .btn-danger:hover {
-    background-color: #c0392b;
+    background: linear-gradient(90deg, #e35d5b 0%, #e53935 100%);
+}
+
+.btn-save {
+    background: linear-gradient(90deg, #26a69a 0%, #43cea2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 4px 16px #26a69a22;
+    transition: background 0.2s, transform 0.08s, box-shadow 0.2s;
+}
+
+.btn-save:hover:not(:disabled) {
+    background: linear-gradient(90deg, #43cea2 0%, #26a69a 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 8px 24px #26a69a33;
+}
+
+.btn-cancel {
+    background: #b2dfdb;
+    color: #0f2027;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: background 0.2s, transform 0.08s;
+}
+
+.btn-cancel:hover:not(:disabled) {
+    background: #80cbc4;
+    color: #fff;
+    transform: translateY(-2px) scale(1.03);
 }
 
 /* Edit Form Styles */
